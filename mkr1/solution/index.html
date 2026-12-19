@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Підказувач PowerShell</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { background: #f2f5f7; color: #172841; font: 17px/1.5 "Segoe UI", sans-serif; margin: 0; }
+    main { width: min(100% - 36px, 770px); margin: 64px auto; }
+    h1 { font-size: clamp(27px, 5vw, 38px); line-height: 1.16; margin: 0 0 28px; }
+    label { font-weight: 600; display: block; margin-bottom: 6px; }
+    form, .result { padding: 24px; border: 1px solid #d5dfe6; background: white; border-radius: 14px; }
+    .input-row { display: flex; gap: 8px; flex-wrap: wrap; }
+    input, select, button { font: inherit; padding: 9px 11px; min-height: 44px; border: 1px solid #8196a7; border-radius: 7px; }
+    input { flex: 1 1 300px; min-width: 0; }
+    button { background: #164c69; color: white; border-color: #164c69; cursor: pointer; }
+    button:disabled { opacity: .55; cursor: default; }
+    select { max-width: 100%; margin-top: 14px; background: white; }
+    :focus-visible { outline: 3px solid #2b718f; outline-offset: 2px; }
+    .result { margin-top: 16px; }
+    h2 { margin: 0 0 10px; font-size: 22px; }
+    pre { margin: 0 0 13px; padding: 13px; background: #edf2f7; border-radius: 6px; white-space: pre-wrap; overflow-wrap: anywhere; }
+    p { margin: 0 0 10px; }
+    #copy-status { padding-left: 8px; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Підказувач команд PowerShell</h1>
+  <form id="lookup">
+    <label for="query">Що хочеш зробити?</label>
+    <div class="input-row">
+      <input id="query" maxlength="500" required placeholder="Наприклад, які процеси займають найбільше пам’яті" autofocus>
+      <button id="submit">Знайти команду</button>
+    </div>
+    <select id="examples" aria-label="Приклади запитів">
+      <option value="">Обрати приклад</option>
+    </select>
+  </form>
+  <section class="result" id="result" aria-live="polite" hidden>
+    <h2 id="answer"></h2>
+    <pre id="command" hidden></pre>
+    <p id="note"></p>
+    <button id="copy" type="button" hidden>Копіювати команду</button>
+    <span id="copy-status" role="status"></span>
+  </section>
+</main>
+<script>
+  const field = (id) => document.getElementById(id);
+  const form = field("lookup");
+  const query = field("query");
+  const examples = field("examples");
+
+  function show(title, command, note) {
+    field("answer").textContent = title;
+    field("command").textContent = command;
+    field("command").hidden = !command;
+    field("note").textContent = note;
+    field("copy").hidden = !command;
+    field("copy-status").textContent = "";
+    field("result").hidden = false;
+  }
+
+  async function search(event) {
+    event.preventDefault();
+    const source = query.value;
+    field("submit").disabled = true;
+    try {
+      const response = await fetch("/ask", {
+        method: "POST",
+        headers: {"Content-Type": "application/json"},
+        body: JSON.stringify({query: source})
+      });
+      const data = await response.json();
+      if (query.value !== source) return;
+      if (!response.ok) {
+        show("Перевір запит", "", data.error);
+      } else if (data.entry) {
+        show(data.entry.title, data.entry.command, data.entry.note);
+      } else {
+        show("Не впізнав задачу", "", "Опиши одну дію або вибери приклад зі списку.");
+      }
+    } catch {
+      show("Немає зв’язку з підказувачем", "", "Перевір, чи запущено web_app.py у PowerShell.");
+    } finally {
+      field("submit").disabled = false;
+    }
+  }
+
+  form.addEventListener("submit", search);
+  query.addEventListener("input", () => { field("result").hidden = true; });
+  examples.addEventListener("change", () => {
+    if (examples.value) {
+      query.value = examples.value;
+      field("result").hidden = true;
+      form.requestSubmit();
+    }
+  });
+
+  field("copy").addEventListener("click", async () => {
+    try {
+      await navigator.clipboard.writeText(field("command").textContent);
+      field("copy-status").textContent = "Скопійовано";
+    } catch {
+      field("copy-status").textContent = "Виділи команду й натисни Ctrl+C.";
+    }
+  });
+
+  fetch("/examples")
+    .then((response) => {
+      if (!response.ok) throw new Error("Examples unavailable");
+      return response.json();
+    })
+    .then((items) => {
+      examples.options[0].text = "Обрати приклад (" + items.length + ")";
+      items.forEach((item) => examples.add(new Option(item.title, item.query)));
+    })
+    .catch(() => { examples.disabled = true; });
+</script>
+</body>
+</html>

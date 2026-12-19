@@ -1,0 +1,831 @@
+{
+  "total": 58,
+  "supported": 48,
+  "outside": 10,
+  "summary": {
+    "words": {
+      "correct": 36,
+      "supported_correct": 28,
+      "outside_refused": 8
+    },
+    "chars": {
+      "correct": 47,
+      "supported_correct": 38,
+      "outside_refused": 9
+    }
+  },
+  "cases": [
+    {
+      "expected": "recent",
+      "query": "Які файли я редагував останніми?",
+      "words": {
+        "predicted": null,
+        "similarity": 0.35,
+        "margin": 0.038
+      },
+      "chars": {
+        "predicted": "recent",
+        "similarity": 0.322,
+        "margin": 0.082
+      }
+    },
+    {
+      "expected": "recent",
+      "query": "Виведи документи в порядку від найсвіжіших змін",
+      "words": {
+        "predicted": null,
+        "similarity": 0.173,
+        "margin": 0.004
+      },
+      "chars": {
+        "predicted": "pdf",
+        "similarity": 0.338,
+        "margin": 0.116
+      }
+    },
+    {
+      "expected": "large",
+      "query": "Переліч найважчі файли у цій теці",
+      "words": {
+        "predicted": null,
+        "similarity": 0.277,
+        "margin": 0.027
+      },
+      "chars": {
+        "predicted": "processes",
+        "similarity": 0.408,
+        "margin": 0.132
+      }
+    },
+    {
+      "expected": "large",
+      "query": "Хто з файлів має найбільший розмір?",
+      "words": {
+        "predicted": null,
+        "similarity": 0.17,
+        "margin": 0.008
+      },
+      "chars": {
+        "predicted": "large",
+        "similarity": 0.43,
+        "margin": 0.242
+      }
+    },
+    {
+      "expected": "folders",
+      "query": "Які каталоги вкладені сюди?",
+      "words": {
+        "predicted": "folders",
+        "similarity": 0.364,
+        "margin": 0.186
+      },
+      "chars": {
+        "predicted": "folders",
+        "similarity": 0.483,
+        "margin": 0.195
+      }
+    },
+    {
+      "expected": "folders",
+      "query": "Виведи список підпапок без файлів",
+      "words": {
+        "predicted": null,
+        "similarity": 0.2,
+        "margin": 0.004
+      },
+      "chars": {
+        "predicted": "count",
+        "similarity": 0.293,
+        "margin": 0.1
+      }
+    },
+    {
+      "expected": "disk",
+      "query": "Скіки гігабайтів залишилося вільними на диску",
+      "words": {
+        "predicted": null,
+        "similarity": 0.249,
+        "margin": 0.029
+      },
+      "chars": {
+        "predicted": null,
+        "similarity": 0.31,
+        "margin": 0.001
+      }
+    },
+    {
+      "expected": "disk",
+      "query": "Який обсяг ще доступний на моїх дисках?",
+      "words": {
+        "predicted": "disk",
+        "similarity": 0.433,
+        "margin": 0.239
+      },
+      "chars": {
+        "predicted": "disk",
+        "similarity": 0.647,
+        "margin": 0.432
+      }
+    },
+    {
+      "expected": "python",
+      "query": "Номер версії пайтону",
+      "words": {
+        "predicted": null,
+        "similarity": 0.563,
+        "margin": 0.032
+      },
+      "chars": {
+        "predicted": "python",
+        "similarity": 1.0,
+        "margin": 0.324
+      }
+    },
+    {
+      "expected": "python",
+      "query": "Яку версію пітон запускає у цій консолі?",
+      "words": {
+        "predicted": null,
+        "similarity": 0.224,
+        "margin": 0.013
+      },
+      "chars": {
+        "predicted": null,
+        "similarity": 0.385,
+        "margin": 0.009
+      }
+    },
+    {
+      "expected": "node",
+      "query": "Номер версії ноди",
+      "words": {
+        "predicted": null,
+        "similarity": 0.597,
+        "margin": 0.034
+      },
+      "chars": {
+        "predicted": "node",
+        "similarity": 1.0,
+        "margin": 0.274
+      }
+    },
+    {
+      "expected": "node",
+      "query": "Яка версія nodejs працює тут",
+      "words": {
+        "predicted": null,
+        "similarity": 0.359,
+        "margin": 0.014
+      },
+      "chars": {
+        "predicted": "node",
+        "similarity": 0.466,
+        "margin": 0.124
+      }
+    },
+    {
+      "expected": "git",
+      "query": "Чи лишилися незакоміченими мої зміни у гіті",
+      "words": {
+        "predicted": "git",
+        "similarity": 0.261,
+        "margin": 0.055
+      },
+      "chars": {
+        "predicted": "git",
+        "similarity": 0.624,
+        "margin": 0.5
+      }
+    },
+    {
+      "expected": "git",
+      "query": "Які зміни бачить git у робочому дереві?",
+      "words": {
+        "predicted": "git",
+        "similarity": 0.391,
+        "margin": 0.236
+      },
+      "chars": {
+        "predicted": "git",
+        "similarity": 0.252,
+        "margin": 0.093
+      }
+    },
+    {
+      "expected": "path",
+      "query": "Де зараз знаходиться термінал, який це шлях?",
+      "words": {
+        "predicted": "path",
+        "similarity": 0.454,
+        "margin": 0.273
+      },
+      "chars": {
+        "predicted": "path",
+        "similarity": 0.475,
+        "margin": 0.247
+      }
+    },
+    {
+      "expected": "path",
+      "query": "У якій директорії я працюю зараз?",
+      "words": {
+        "predicted": "path",
+        "similarity": 0.31,
+        "margin": 0.056
+      },
+      "chars": {
+        "predicted": "path",
+        "similarity": 0.449,
+        "margin": 0.156
+      }
+    },
+    {
+      "expected": null,
+      "query": "Переклади з німецької Guten Morgen",
+      "words": {
+        "predicted": null,
+        "similarity": 0.0,
+        "margin": 0.0
+      },
+      "chars": {
+        "predicted": null,
+        "similarity": 0.073,
+        "margin": 0.0
+      }
+    },
+    {
+      "expected": null,
+      "query": "Зроби резервну копію фотографій",
+      "words": {
+        "predicted": null,
+        "similarity": 0.0,
+        "margin": 0.0
+      },
+      "chars": {
+        "predicted": null,
+        "similarity": 0.149,
+        "margin": 0.049
+      }
+    },
+    {
+      "expected": null,
+      "query": "Покажи погоду на завтра",
+      "words": {
+        "predicted": null,
+        "similarity": 0.0,
+        "margin": 0.0
+      },
+      "chars": {
+        "predicted": null,
+        "similarity": 0.145,
+        "margin": 0.084
+      }
+    },
+    {
+      "expected": null,
+      "query": "Порахуй квадратний корінь із дев’яти",
+      "words": {
+        "predicted": null,
+        "similarity": 0.0,
+        "margin": 0.0
+      },
+      "chars": {
+        "predicted": null,
+        "similarity": 0.169,
+        "margin": 0.104
+      }
+    },
+    {
+      "expected": null,
+      "query": "Встанови python і nodejs",
+      "words": {
+        "predicted": "python",
+        "similarity": 0.382,
+        "margin": 0.382
+      },
+      "chars": {
+        "predicted": null,
+        "similarity": 0.0,
+        "margin": 0.0
+      }
+    },
+    {
+      "expected": null,
+      "query": "Покажи останні зміни, але відсортуй за розміром",
+      "words": {
+        "predicted": "large",
+        "similarity": 0.398,
+        "margin": 0.134
+      },
+      "chars": {
+        "predicted": "large",
+        "similarity": 0.404,
+        "margin": 0.09
+      }
+    },
+    {
+      "expected": "count",
+      "query": "Скільки файлів лежить у цій теці?",
+      "words": {
+        "predicted": "count",
+        "similarity": 0.46,
+        "margin": 0.261
+      },
+      "chars": {
+        "predicted": "count",
+        "similarity": 0.422,
+        "margin": 0.209
+      }
+    },
+    {
+      "expected": "count",
+      "query": "Дай загальну кількість звичайних файлів",
+      "words": {
+        "predicted": "count",
+        "similarity": 0.416,
+        "margin": 0.224
+      },
+      "chars": {
+        "predicted": "count",
+        "similarity": 0.443,
+        "margin": 0.049
+      }
+    },
+    {
+      "expected": "hidden",
+      "query": "Які приховані документи є тут?",
+      "words": {
+        "predicted": "folders",
+        "similarity": 0.69,
+        "margin": 0.456
+      },
+      "chars": {
+        "predicted": "hidden",
+        "similarity": 0.491,
+        "margin": 0.087
+      }
+    },
+    {
+      "expected": "hidden",
+      "query": "Виведи приховані папки і файли",
+      "words": {
+        "predicted": "hidden",
+        "similarity": 0.585,
+        "margin": 0.391
+      },
+      "chars": {
+        "predicted": "hidden",
+        "similarity": 0.564,
+        "margin": 0.376
+      }
+    },
+    {
+      "expected": "pdf",
+      "query": "Виведи назви всіх пдф у моєму каталозі",
+      "words": {
+        "predicted": null,
+        "similarity": 0.23,
+        "margin": 0.011
+      },
+      "chars": {
+        "predicted": null,
+        "similarity": 0.206,
+        "margin": 0.005
+      }
+    },
+    {
+      "expected": "pdf",
+      "query": "Чи є файли з розширенням pdf?",
+      "words": {
+        "predicted": null,
+        "similarity": 0.272,
+        "margin": 0.021
+      },
+      "chars": {
+        "predicted": null,
+        "similarity": 0.208,
+        "margin": 0.025
+      }
+    },
+    {
+      "expected": "zip",
+      "query": "Чи є тут zip-архіви?",
+      "words": {
+        "predicted": null,
+        "similarity": 0.577,
+        "margin": 0.011
+      },
+      "chars": {
+        "predicted": "zip",
+        "similarity": 0.65,
+        "margin": 0.285
+      }
+    },
+    {
+      "expected": "zip",
+      "query": "Треба перелічити зіпи з цієї теки",
+      "words": {
+        "predicted": "hidden",
+        "similarity": 0.242,
+        "margin": 0.242
+      },
+      "chars": {
+        "predicted": "zip",
+        "similarity": 0.324,
+        "margin": 0.114
+      }
+    },
+    {
+      "expected": "branch",
+      "query": "Як називається моя поточна гіт-гілка?",
+      "words": {
+        "predicted": "branch",
+        "similarity": 0.497,
+        "margin": 0.265
+      },
+      "chars": {
+        "predicted": "branch",
+        "similarity": 0.585,
+        "margin": 0.327
+      }
+    },
+    {
+      "expected": "branch",
+      "query": "Підкажи ім’я активної гілки git",
+      "words": {
+        "predicted": "branch",
+        "similarity": 0.293,
+        "margin": 0.107
+      },
+      "chars": {
+        "predicted": "branch",
+        "similarity": 0.357,
+        "margin": 0.127
+      }
+    },
+    {
+      "expected": "commits",
+      "query": "Які були останні п’ять комітів?",
+      "words": {
+        "predicted": "commits",
+        "similarity": 0.275,
+        "margin": 0.079
+      },
+      "chars": {
+        "predicted": "commits",
+        "similarity": 0.476,
+        "margin": 0.192
+      }
+    },
+    {
+      "expected": "commits",
+      "query": "Хочу глянути недавні коміти в історії git",
+      "words": {
+        "predicted": "commits",
+        "similarity": 0.395,
+        "margin": 0.242
+      },
+      "chars": {
+        "predicted": "commits",
+        "similarity": 0.367,
+        "margin": 0.21
+      }
+    },
+    {
+      "expected": "shell",
+      "query": "Який у мене номер версії PowerShell?",
+      "words": {
+        "predicted": null,
+        "similarity": 0.448,
+        "margin": 0.025
+      },
+      "chars": {
+        "predicted": "shell",
+        "similarity": 0.574,
+        "margin": 0.085
+      }
+    },
+    {
+      "expected": "shell",
+      "query": "Яка версія pwsh у цьому вікні?",
+      "words": {
+        "predicted": "shell",
+        "similarity": 0.436,
+        "margin": 0.091
+      },
+      "chars": {
+        "predicted": "shell",
+        "similarity": 0.684,
+        "margin": 0.327
+      }
+    },
+    {
+      "expected": "pip",
+      "query": "Якої версії у мене pip?",
+      "words": {
+        "predicted": "pip",
+        "similarity": 0.328,
+        "margin": 0.09
+      },
+      "chars": {
+        "predicted": "pip",
+        "similarity": 0.46,
+        "margin": 0.197
+      }
+    },
+    {
+      "expected": "pip",
+      "query": "Як перевірити номер версії pip у цьому оточенні?",
+      "words": {
+        "predicted": null,
+        "similarity": 0.438,
+        "margin": 0.025
+      },
+      "chars": {
+        "predicted": "pip",
+        "similarity": 0.61,
+        "margin": 0.167
+      }
+    },
+    {
+      "expected": "os",
+      "query": "Яка збірка вінди встановлена?",
+      "words": {
+        "predicted": "node",
+        "similarity": 0.5,
+        "margin": 0.176
+      },
+      "chars": {
+        "predicted": "node",
+        "similarity": 0.595,
+        "margin": 0.11
+      }
+    },
+    {
+      "expected": "os",
+      "query": "Виведи номер збірки системи Windows",
+      "words": {
+        "predicted": "os",
+        "similarity": 0.733,
+        "margin": 0.518
+      },
+      "chars": {
+        "predicted": "os",
+        "similarity": 0.713,
+        "margin": 0.472
+      }
+    },
+    {
+      "expected": "memory",
+      "query": "Скільки оперативки встановлено в системі?",
+      "words": {
+        "predicted": "memory",
+        "similarity": 0.518,
+        "margin": 0.327
+      },
+      "chars": {
+        "predicted": "memory",
+        "similarity": 0.812,
+        "margin": 0.473
+      }
+    },
+    {
+      "expected": "memory",
+      "query": "Який загальний обсяг RAM на моєму ПК?",
+      "words": {
+        "predicted": null,
+        "similarity": 0.22,
+        "margin": 0.031
+      },
+      "chars": {
+        "predicted": "memory",
+        "similarity": 0.33,
+        "margin": 0.095
+      }
+    },
+    {
+      "expected": "cpu",
+      "query": "Ім’я моделі процесора та кількість ядер",
+      "words": {
+        "predicted": "cpu",
+        "similarity": 0.692,
+        "margin": 0.47
+      },
+      "chars": {
+        "predicted": "cpu",
+        "similarity": 0.798,
+        "margin": 0.467
+      }
+    },
+    {
+      "expected": "cpu",
+      "query": "Скільки фізичних ядер в моєму CPU?",
+      "words": {
+        "predicted": "cpu",
+        "similarity": 0.604,
+        "margin": 0.44
+      },
+      "chars": {
+        "predicted": "cpu",
+        "similarity": 0.526,
+        "margin": 0.347
+      }
+    },
+    {
+      "expected": "uptime",
+      "query": "Давно Windows працює без перезавантаження?",
+      "words": {
+        "predicted": "uptime",
+        "similarity": 0.455,
+        "margin": 0.139
+      },
+      "chars": {
+        "predicted": "uptime",
+        "similarity": 0.611,
+        "margin": 0.309
+      }
+    },
+    {
+      "expected": "uptime",
+      "query": "Який зараз аптайм компа?",
+      "words": {
+        "predicted": "uptime",
+        "similarity": 0.318,
+        "margin": 0.066
+      },
+      "chars": {
+        "predicted": null,
+        "similarity": 0.329,
+        "margin": 0.002
+      }
+    },
+    {
+      "expected": "processes",
+      "query": "Які процеси зараз з’їдають найбільше RAM?",
+      "words": {
+        "predicted": "processes",
+        "similarity": 0.412,
+        "margin": 0.114
+      },
+      "chars": {
+        "predicted": "processes",
+        "similarity": 0.599,
+        "margin": 0.158
+      }
+    },
+    {
+      "expected": "processes",
+      "query": "Знайди, що забиває оперативку: покажи процеси",
+      "words": {
+        "predicted": "processes",
+        "similarity": 0.358,
+        "margin": 0.358
+      },
+      "chars": {
+        "predicted": "processes",
+        "similarity": 0.43,
+        "margin": 0.262
+      }
+    },
+    {
+      "expected": "history",
+      "query": "Покажи історію команд у цій консолі",
+      "words": {
+        "predicted": null,
+        "similarity": 0.279,
+        "margin": 0.036
+      },
+      "chars": {
+        "predicted": "history",
+        "similarity": 0.519,
+        "margin": 0.127
+      }
+    },
+    {
+      "expected": "history",
+      "query": "Що я вводив у термінал до цього?",
+      "words": {
+        "predicted": "history",
+        "similarity": 0.259,
+        "margin": 0.056
+      },
+      "chars": {
+        "predicted": null,
+        "similarity": 0.319,
+        "margin": 0.009
+      }
+    },
+    {
+      "expected": "date",
+      "query": "Яка нині дата на комп’ютері?",
+      "words": {
+        "predicted": "date",
+        "similarity": 0.493,
+        "margin": 0.088
+      },
+      "chars": {
+        "predicted": "date",
+        "similarity": 0.535,
+        "margin": 0.1
+      }
+    },
+    {
+      "expected": "date",
+      "query": "Котра зараз година на системному годиннику?",
+      "words": {
+        "predicted": "date",
+        "similarity": 0.706,
+        "margin": 0.496
+      },
+      "chars": {
+        "predicted": "date",
+        "similarity": 0.709,
+        "margin": 0.493
+      }
+    },
+    {
+      "expected": "net",
+      "query": "Виведи активні адаптери мережі",
+      "words": {
+        "predicted": "net",
+        "similarity": 0.525,
+        "margin": 0.525
+      },
+      "chars": {
+        "predicted": "net",
+        "similarity": 0.686,
+        "margin": 0.549
+      }
+    },
+    {
+      "expected": "net",
+      "query": "Яка швидкість підключення мережевого адаптера?",
+      "words": {
+        "predicted": "net",
+        "similarity": 0.246,
+        "margin": 0.054
+      },
+      "chars": {
+        "predicted": "net",
+        "similarity": 0.467,
+        "margin": 0.361
+      }
+    },
+    {
+      "expected": null,
+      "query": "Покажи прогноз курсу євро",
+      "words": {
+        "predicted": null,
+        "similarity": 0.0,
+        "margin": 0.0
+      },
+      "chars": {
+        "predicted": null,
+        "similarity": 0.073,
+        "margin": 0.018
+      }
+    },
+    {
+      "expected": null,
+      "query": "Відкрий браузер і переклади сторінку",
+      "words": {
+        "predicted": null,
+        "similarity": 0.0,
+        "margin": 0.0
+      },
+      "chars": {
+        "predicted": null,
+        "similarity": 0.095,
+        "margin": 0.011
+      }
+    },
+    {
+      "expected": null,
+      "query": "Порахуй два плюс два",
+      "words": {
+        "predicted": null,
+        "similarity": 0.0,
+        "margin": 0.0
+      },
+      "chars": {
+        "predicted": null,
+        "similarity": 0.199,
+        "margin": 0.139
+      }
+    },
+    {
+      "expected": null,
+      "query": "Надішли повідомлення другу",
+      "words": {
+        "predicted": null,
+        "similarity": 0.0,
+        "margin": 0.0
+      },
+      "chars": {
+        "predicted": null,
+        "similarity": 0.084,
+        "margin": 0.024
+      }
+    }
+  ]
+}

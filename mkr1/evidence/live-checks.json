@@ -1,0 +1,63 @@
+[
+  {
+    "context": "Знайти підпапки з кодом і доказами",
+    "query": "Які підпапки тут є у папці МКР?",
+    "assistant_stdout": [
+      "Схожість: 0.790  |  Відрив: 0.580",
+      "Підпапки в поточній папці",
+      "Get-ChildItem -Directory | Select-Object Name",
+      "Назви безпосередніх підпапок."
+    ],
+    "observed_stdout": [
+      "evidence",
+      "solution"
+    ],
+    "assistant_ms": 206
+  },
+  {
+    "context": "Перевірити розміри файлів рішення перед публікацією",
+    "query": "Які файли тут найбільші за розміром?",
+    "assistant_stdout": [
+      "Схожість: 0.890  |  Відрив: 0.606",
+      "Найбільші файли",
+      "Get-ChildItem -File | Sort-Object Length -Descending | Select-Object -First 5 Name, Length",
+      "П’ять найбільших файлів у поточній папці. Розмір у байтах."
+    ],
+    "observed_stdout": [
+      "catalog.json — 4252 байт",
+      "assistant.py — 4221 байт",
+      "evaluate.py — 2552 байт"
+    ],
+    "assistant_ms": 162
+  },
+  {
+    "context": "Перевірити версію середовища, у якому запускається прототип",
+    "query": "Підкажи версію пайтона для запуску коду",
+    "assistant_stdout": [
+      "Схожість: 0.354  |  Відрив: 0.146",
+      "Версія Python",
+      "python --version",
+      "Версія Python, який запускається командою python."
+    ],
+    "observed_stdout": [
+      "Python 3.11.9"
+    ],
+    "assistant_ms": 135
+  },
+  {
+    "context": "Перевірити вільне місце на диску перед записом відео",
+    "query": "Чи маю вільні гігабайти на диску?",
+    "assistant_stdout": [
+      "Схожість: 0.634  |  Відрив: 0.517",
+      "Вільне місце на дисках",
+      "Get-PSDrive -PSProvider FileSystem | Select-Object Name, @{Name='FreeGB';Expression={[math]::Round($_.Free / 1GB, 2)}}",
+      "Вільне місце на кожному доступному файловому диску в ГБ."
+    ],
+    "observed_stdout": [
+      "C: 27,19 ГБ",
+      "R: 67,74 ГБ",
+      "Temp: 27,19 ГБ"
+    ],
+    "assistant_ms": 151
+  }
+]
