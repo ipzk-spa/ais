@@ -1,0 +1,12 @@
+model,task,val_loss,last_val_loss,step,seconds,generation,threshold,parameters,ms_per_text,accuracy
+minigpt_v1,mini-GPT,4.279582262039185,4.2983362674713135,1000.0,7.988792307000011,"Українамівульних газпечологія — .
+ Павськоювання, аграситіяргається карганізпеп'є двому не",,,,
+minigpt_v2,mini-GPT,4.279252926508586,4.297880570093791,1000.0,11.295560108000018,"Україна, клій SIII етурганічної лій хімії і Енні цескологічних сеормагаємонцалеелень",,,,
+minigpt_v1_eval50,mini-GPT,4.259345690409343,4.2983362674713135,1350.0,8.324493176999994,"Україна видії, що матворю, харстювання імволів.
+
+Діаметртроменше з 1937), що велізуваються з одна",,,,
+tabularisai/multilingual-sentiment-analysis,sentiment,,,,,,0.5,135328517.0,3.454217555555614,0.8888888888888888
+lxyuan/distilbert-base-multilingual-cased-sentiments-student,sentiment,,,,,,0.5,135326979.0,2.2587100000003426,0.7222222222222222
+tabularisai/multilingual-sentiment-analysis,sentiment,,,,,,0.35,135328517.0,3.454217555555614,0.8888888888888888
+tabularisai/multilingual-sentiment-analysis,sentiment,,,,,,0.45,135328517.0,3.454217555555614,0.8888888888888888
+tabularisai/multilingual-sentiment-analysis,sentiment,,,,,,0.65,135328517.0,3.454217555555614,0.8888888888888888
